@@ -1,4 +1,5 @@
-# MiApp
+# app-control-gastos-frontend
+Frontend de App para controlar gastos del hogar
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
 
